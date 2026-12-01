@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "mac-htop-project"]
+	url = mk-htop
+	fetch = +refs/heads/*:refs/remotes/mac-htop-project/*
